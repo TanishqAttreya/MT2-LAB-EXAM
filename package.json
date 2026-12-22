@@ -1,0 +1,21 @@
+{
+  "name": "mt2labexam",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000M\u0000T\u00002\u0000-\u0000L\u0000A\u0000B\u0000-\u0000E\u0000X\u0000A\u0000M\u0000\r\u0000 \u0000",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TanishqAttreya/MT2-LAB-EXAM.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/TanishqAttreya/MT2-LAB-EXAM/issues"
+  },
+  "homepage": "https://github.com/TanishqAttreya/MT2-LAB-EXAM#readme"
+}
